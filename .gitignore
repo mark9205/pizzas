@@ -1,0 +1,9 @@
+server/node_modules
+client/node_modules
+dist
+node_modules
+*.log
+.DS_Store
+
+# База данных SQLite (раскомментировать для продакшена)
+# database.sqlite
